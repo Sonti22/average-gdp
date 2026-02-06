@@ -1,0 +1,13 @@
+country,year,gdp,gdp_growth,inflation,unemployment,population,continent
+United States,2023,25462,2.1,3.4,3.7,339,North America
+United States,2022,23315,2.1,8.0,3.6,338,North America
+United States,2021,22994,5.9,4.7,5.3,337,North America
+China,2023,17963,5.2,2.5,5.2,1425,Asia
+China,2022,17734,3.0,2.0,5.6,1423,Asia
+China,2021,17734,8.4,1.0,5.1,1420,Asia
+Germany,2023,4086,-0.3,6.2,3.0,83,Europe
+Germany,2022,4072,1.8,8.7,3.1,83,Europe
+Germany,2021,4257,2.6,3.1,3.6,83,Europe
+Japan,2023,4230,1.9,3.2,2.6,124,Asia
+Japan,2022,4234,1.0,2.5,2.6,125,Asia
+Japan,2021,4937,1.6,-0.2,2.8,125,Asia
